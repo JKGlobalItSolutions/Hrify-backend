@@ -17,7 +17,7 @@ app.use(bodyParser.urlencoded({ extended: false }));
 app.use(bodyParser.json());
 
 // MongoDB connection
-mongoose.connect(process.env.MONGODB_URI || "mongodb://localhost:27017", {
+mongoose.connect(process.env.MONGODB_URI || "mongodb+srv://<jkglobalitsolution_db_user>:<AX4IS0mssqVBGdqD>@cluster0.ynmwhsj.mongodb.net/?appName=Cluster0", {
   useNewUrlParser: true,
   useUnifiedTopology: true
 }).then(() => {
